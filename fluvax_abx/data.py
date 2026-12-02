@@ -18,7 +18,7 @@ import numpy as np
 import pandas as pd
 
 FLUVAX_URL = "https://data.cdc.gov/resource/vh55-3he6.csv"
-SEASON_MONTH_ORDER = [8, 9, 10, 11, 12, 1, 2, 3, 4, 5, 6, 7]
+SEASON_MONTH_ORDER = [7, 8, 9, 10, 11, 12, 1, 2, 3, 4, 5, 6]  # seasons run July to June; coverage is cumulative
 
 STATES = {
     "Alabama", "Alaska", "Arizona", "Arkansas", "California", "Colorado", "Connecticut",

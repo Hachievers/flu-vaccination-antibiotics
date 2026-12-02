@@ -36,3 +36,11 @@ def test_trend_forecast_and_backtest_shapes():
     assert (fc["lo95"] <= fc["median"]).all() and (fc["median"] <= fc["hi95"]).all()
     bt = backtest_trend(rx, holdout_year=int(rx["year"].max()))
     assert len(bt) > 0
+
+
+def test_july_is_start_of_season_not_end():
+    raw = pd.DataFrame({
+        "geography": ["Georgia"] * 3, "year_season": ["2022-23"] * 3,
+        "month": ["7", "12", "5"], "coverage_estimate": ["0.6", "37.2", "43.9"]})
+    out = end_of_season_coverage(raw)
+    assert out.loc[0, "coverage"] == 43.9
