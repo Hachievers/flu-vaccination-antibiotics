@@ -1,0 +1,358 @@
+state,year,rate_per_1000
+Alabama,2019,1108
+Alabama,2020,922
+Alabama,2021,985
+Alabama,2022,1030
+Alabama,2023,1061
+Alabama,2024,1027
+Alabama,2025,949
+Alaska,2019,447
+Alaska,2020,348
+Alaska,2021,354
+Alaska,2022,403
+Alaska,2023,426
+Alaska,2024,478
+Alaska,2025,433
+Arizona,2019,670
+Arizona,2020,547
+Arizona,2021,566
+Arizona,2022,634
+Arizona,2023,632
+Arizona,2024,632
+Arizona,2025,603
+Arkansas,2019,1028
+Arkansas,2020,844
+Arkansas,2021,927
+Arkansas,2022,1020
+Arkansas,2023,1039
+Arkansas,2024,1014
+Arkansas,2025,939
+California,2019,519
+California,2020,421
+California,2021,411
+California,2022,470
+California,2023,504
+California,2024,513
+California,2025,487
+Colorado,2019,513
+Colorado,2020,418
+Colorado,2021,425
+Colorado,2022,484
+Colorado,2023,514
+Colorado,2024,501
+Colorado,2025,488
+Connecticut,2019,788
+Connecticut,2020,617
+Connecticut,2021,605
+Connecticut,2022,694
+Connecticut,2023,770
+Connecticut,2024,754
+Connecticut,2025,704
+Delaware,2019,794
+Delaware,2020,618
+Delaware,2021,619
+Delaware,2022,703
+Delaware,2023,759
+Delaware,2024,751
+Delaware,2025,686
+District of Columbia,2019,798
+District of Columbia,2020,627
+District of Columbia,2021,673
+District of Columbia,2022,748
+District of Columbia,2023,826
+District of Columbia,2024,795
+District of Columbia,2025,753
+Florida,2019,795
+Florida,2020,656
+Florida,2021,721
+Florida,2022,781
+Florida,2023,809
+Florida,2024,784
+Florida,2025,766
+Georgia,2019,836
+Georgia,2020,682
+Georgia,2021,749
+Georgia,2022,802
+Georgia,2023,835
+Georgia,2024,810
+Georgia,2025,764
+Hawaii,2019,569
+Hawaii,2020,420
+Hawaii,2021,392
+Hawaii,2022,474
+Hawaii,2023,550
+Hawaii,2024,600
+Hawaii,2025,578
+Idaho,2019,625
+Idaho,2020,506
+Idaho,2021,514
+Idaho,2022,565
+Idaho,2023,560
+Idaho,2024,557
+Idaho,2025,541
+Illinois,2019,754
+Illinois,2020,606
+Illinois,2021,604
+Illinois,2022,701
+Illinois,2023,762
+Illinois,2024,744
+Illinois,2025,706
+Indiana,2019,855
+Indiana,2020,680
+Indiana,2021,701
+Indiana,2022,782
+Indiana,2023,824
+Indiana,2024,826
+Indiana,2025,755
+Iowa,2019,861
+Iowa,2020,665
+Iowa,2021,677
+Iowa,2022,760
+Iowa,2023,766
+Iowa,2024,764
+Iowa,2025,743
+Kansas,2019,882
+Kansas,2020,690
+Kansas,2021,724
+Kansas,2022,803
+Kansas,2023,837
+Kansas,2024,832
+Kansas,2025,780
+Kentucky,2019,1143
+Kentucky,2020,887
+Kentucky,2021,938
+Kentucky,2022,1053
+Kentucky,2023,1128
+Kentucky,2024,1089
+Kentucky,2025,998
+Louisiana,2019,1110
+Louisiana,2020,920
+Louisiana,2021,1015
+Louisiana,2022,1066
+Louisiana,2023,1097
+Louisiana,2024,1047
+Louisiana,2025,983
+Maine,2019,679
+Maine,2020,517
+Maine,2021,508
+Maine,2022,571
+Maine,2023,624
+Maine,2024,664
+Maine,2025,629
+Maryland,2019,710
+Maryland,2020,562
+Maryland,2021,551
+Maryland,2022,631
+Maryland,2023,692
+Maryland,2024,681
+Maryland,2025,638
+Massachusetts,2019,696
+Massachusetts,2020,548
+Massachusetts,2021,545
+Massachusetts,2022,621
+Massachusetts,2023,682
+Massachusetts,2024,695
+Massachusetts,2025,649
+Michigan,2019,816
+Michigan,2020,657
+Michigan,2021,675
+Michigan,2022,755
+Michigan,2023,802
+Michigan,2024,812
+Michigan,2025,744
+Minnesota,2019,581
+Minnesota,2020,455
+Minnesota,2021,466
+Minnesota,2022,522
+Minnesota,2023,564
+Minnesota,2024,570
+Minnesota,2025,536
+Mississippi,2019,1130
+Mississippi,2020,956
+Mississippi,2021,1083
+Mississippi,2022,1149
+Mississippi,2023,1191
+Mississippi,2024,1167
+Mississippi,2025,1109
+Missouri,2019,798
+Missouri,2020,644
+Missouri,2021,675
+Missouri,2022,731
+Missouri,2023,776
+Missouri,2024,757
+Missouri,2025,697
+Montana,2019,589
+Montana,2020,459
+Montana,2021,472
+Montana,2022,522
+Montana,2023,550
+Montana,2024,533
+Montana,2025,531
+Nebraska,2019,920
+Nebraska,2020,718
+Nebraska,2021,760
+Nebraska,2022,824
+Nebraska,2023,851
+Nebraska,2024,840
+Nebraska,2025,794
+Nevada,2019,654
+Nevada,2020,538
+Nevada,2021,540
+Nevada,2022,619
+Nevada,2023,634
+Nevada,2024,621
+Nevada,2025,620
+New Hampshire,2019,688
+New Hampshire,2020,543
+New Hampshire,2021,538
+New Hampshire,2022,615
+New Hampshire,2023,699
+New Hampshire,2024,729
+New Hampshire,2025,684
+New Jersey,2019,844
+New Jersey,2020,656
+New Jersey,2021,635
+New Jersey,2022,749
+New Jersey,2023,811
+New Jersey,2024,791
+New Jersey,2025,740
+New Mexico,2019,640
+New Mexico,2020,519
+New Mexico,2021,530
+New Mexico,2022,617
+New Mexico,2023,616
+New Mexico,2024,619
+New Mexico,2025,604
+New York,2019,853
+New York,2020,675
+New York,2021,666
+New York,2022,766
+New York,2023,841
+New York,2024,836
+New York,2025,779
+North Carolina,2019,789
+North Carolina,2020,625
+North Carolina,2021,644
+North Carolina,2022,722
+North Carolina,2023,787
+North Carolina,2024,787
+North Carolina,2025,739
+North Dakota,2019,696
+North Dakota,2020,547
+North Dakota,2021,581
+North Dakota,2022,649
+North Dakota,2023,665
+North Dakota,2024,689
+North Dakota,2025,675
+Ohio,2019,882
+Ohio,2020,698
+Ohio,2021,718
+Ohio,2022,798
+Ohio,2023,857
+Ohio,2024,865
+Ohio,2025,791
+Oklahoma,2019,843
+Oklahoma,2020,675
+Oklahoma,2021,766
+Oklahoma,2022,808
+Oklahoma,2023,833
+Oklahoma,2024,803
+Oklahoma,2025,753
+Oregon,2019,491
+Oregon,2020,398
+Oregon,2021,387
+Oregon,2022,435
+Oregon,2023,455
+Oregon,2024,464
+Oregon,2025,446
+Pennsylvania,2019,806
+Pennsylvania,2020,647
+Pennsylvania,2021,643
+Pennsylvania,2022,732
+Pennsylvania,2023,787
+Pennsylvania,2024,784
+Pennsylvania,2025,727
+Rhode Island,2019,828
+Rhode Island,2020,635
+Rhode Island,2021,600
+Rhode Island,2022,697
+Rhode Island,2023,771
+Rhode Island,2024,784
+Rhode Island,2025,714
+South Carolina,2019,874
+South Carolina,2020,700
+South Carolina,2021,765
+South Carolina,2022,820
+South Carolina,2023,872
+South Carolina,2024,853
+South Carolina,2025,803
+South Dakota,2019,773
+South Dakota,2020,612
+South Dakota,2021,670
+South Dakota,2022,722
+South Dakota,2023,725
+South Dakota,2024,759
+South Dakota,2025,732
+Tennessee,2019,1046
+Tennessee,2020,842
+Tennessee,2021,904
+Tennessee,2022,967
+Tennessee,2023,1023
+Tennessee,2024,983
+Tennessee,2025,911
+Texas,2019,805
+Texas,2020,637
+Texas,2021,708
+Texas,2022,780
+Texas,2023,805
+Texas,2024,791
+Texas,2025,737
+Utah,2019,663
+Utah,2020,541
+Utah,2021,555
+Utah,2022,625
+Utah,2023,635
+Utah,2024,617
+Utah,2025,587
+Vermont,2019,606
+Vermont,2020,489
+Vermont,2021,460
+Vermont,2022,524
+Vermont,2023,577
+Vermont,2024,609
+Vermont,2025,589
+Virginia,2019,751
+Virginia,2020,591
+Virginia,2021,592
+Virginia,2022,682
+Virginia,2023,747
+Virginia,2024,754
+Virginia,2025,688
+Washington,2019,507
+Washington,2020,397
+Washington,2021,389
+Washington,2022,437
+Washington,2023,466
+Washington,2024,472
+Washington,2025,447
+West Virginia,2019,1193
+West Virginia,2020,974
+West Virginia,2021,1022
+West Virginia,2022,1184
+West Virginia,2023,1253
+West Virginia,2024,1216
+West Virginia,2025,1110
+Wisconsin,2019,621
+Wisconsin,2020,498
+Wisconsin,2021,502
+Wisconsin,2022,554
+Wisconsin,2023,593
+Wisconsin,2024,588
+Wisconsin,2025,559
+Wyoming,2019,738
+Wyoming,2020,586
+Wyoming,2021,619
+Wyoming,2022,689
+Wyoming,2023,714
+Wyoming,2024,682
+Wyoming,2025,678
