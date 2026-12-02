@@ -62,7 +62,7 @@ The synthetic run also shows why the season-matching sensitivity check matters. 
 
 ## Development note
 
-Parts of this code were written with the help of an AI assistant (Claude, Anthropic). The author reviewed, tested and is responsible for all code and results.
+This toolbox was developed by Adeoye Adekunle. The author reviewed, tested and is responsible for all code and results.
 
 ## License
 
